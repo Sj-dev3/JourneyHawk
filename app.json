@@ -22,7 +22,7 @@
         "UIBackgroundModes": ["location"]
       },
       "config": {
-        "googleMapsApiKey": "AIzaSyAcXvr-MwFphZvgkLQagKyKFaKqVojPEbY"
+        "googleMapsApiKey": 
       }
     },
     "android": {
